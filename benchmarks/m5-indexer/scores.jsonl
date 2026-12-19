@@ -1,0 +1,37 @@
+{"sample": "m3-layer2-32768.npz", "score_words": 4227072, "bit_mismatches": 0}
+{"sample": "m4-layer2-262144.npz", "score_words": 33587200, "bit_mismatches": 0}
+{"sample": "m4-layer2-393216.npz", "score_words": 50364416, "bit_mismatches": 0}
+{"sample": "m4-layer2-393216-coherent16.npz", "score_words": 3147088, "bit_mismatches": 0}
+{"sample": "m4-layer2-524288.npz", "score_words": 67141632, "bit_mismatches": 0}
+{"tail": 0, "rows": 16, "score_words": 262144, "bit_mismatches": 0}
+{"tail": 1, "rows": 17, "score_words": 278545, "bit_mismatches": 0}
+{"tail": 2, "rows": 18, "score_words": 294948, "bit_mismatches": 0}
+{"tail": 3, "rows": 19, "score_words": 311353, "bit_mismatches": 0}
+{"tail": 4, "rows": 20, "score_words": 327760, "bit_mismatches": 0}
+{"tail": 5, "rows": 21, "score_words": 344169, "bit_mismatches": 0}
+{"tail": 6, "rows": 22, "score_words": 360580, "bit_mismatches": 0}
+{"tail": 7, "rows": 23, "score_words": 376993, "bit_mismatches": 0}
+{"tail": 8, "rows": 24, "score_words": 393408, "bit_mismatches": 0}
+{"tail": 9, "rows": 25, "score_words": 409825, "bit_mismatches": 0}
+{"tail": 10, "rows": 26, "score_words": 426244, "bit_mismatches": 0}
+{"tail": 11, "rows": 27, "score_words": 442665, "bit_mismatches": 0}
+{"tail": 12, "rows": 28, "score_words": 459088, "bit_mismatches": 0}
+{"tail": 13, "rows": 29, "score_words": 475513, "bit_mismatches": 0}
+{"tail": 14, "rows": 30, "score_words": 491940, "bit_mismatches": 0}
+{"tail": 15, "rows": 31, "score_words": 508369, "bit_mismatches": 0}
+{"tail": 16, "rows": 32, "score_words": 524800, "bit_mismatches": 0}
+{"tail": 17, "rows": 33, "score_words": 541233, "bit_mismatches": 0}
+{"tail": 18, "rows": 34, "score_words": 557668, "bit_mismatches": 0}
+{"tail": 19, "rows": 35, "score_words": 574105, "bit_mismatches": 0}
+{"tail": 20, "rows": 36, "score_words": 590544, "bit_mismatches": 0}
+{"tail": 21, "rows": 37, "score_words": 606985, "bit_mismatches": 0}
+{"tail": 22, "rows": 38, "score_words": 623428, "bit_mismatches": 0}
+{"tail": 23, "rows": 39, "score_words": 639873, "bit_mismatches": 0}
+{"tail": 24, "rows": 40, "score_words": 656320, "bit_mismatches": 0}
+{"tail": 25, "rows": 41, "score_words": 672769, "bit_mismatches": 0}
+{"tail": 26, "rows": 42, "score_words": 689220, "bit_mismatches": 0}
+{"tail": 27, "rows": 43, "score_words": 705673, "bit_mismatches": 0}
+{"tail": 28, "rows": 44, "score_words": 722128, "bit_mismatches": 0}
+{"tail": 29, "rows": 45, "score_words": 738585, "bit_mismatches": 0}
+{"tail": 30, "rows": 46, "score_words": 755044, "bit_mismatches": 0}
+{"tail": 31, "rows": 47, "score_words": 771505, "bit_mismatches": 0}
